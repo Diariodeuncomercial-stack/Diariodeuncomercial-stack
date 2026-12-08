@@ -6,7 +6,7 @@ Ventas, IA y crecimiento para emprendedores. Desde Lima.
 
 - 🎤 **Mis charlas y clases:** https://Diariodeuncomercial-stack.github.io (se ven en el navegador como presentación)
 - 🛠️ Armo todo con IA: decks en HTML, automatizaciones de ventas y tableros
-- 📫 [LinkedIn](https://go.adobe.io/r/eyE59saCDLT) · [Instagram](https://www.instagram.com/diariodeuncomercial_/)
+- 📫 [LinkedIn](https://www.linkedin.com/in/pablo-mateo-balarin-trisano-640639211) · [Instagram](https://www.instagram.com/diariodeuncomercial_/)
 
 ### Charlas recientes
 | Charla | Dónde |

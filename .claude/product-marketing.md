@@ -17,7 +17,9 @@
 ## Qué vendo
 - **Oferta principal (marca personal):** charlas, clases invitadas, webinars y conversatorios para universidades, incubadoras y comunidades de emprendedores ("¿Una charla para tu comunidad?"). Contacto por LinkedIn o Instagram.
 - **Charla a pedido:** "Cómo vender con IA": el stack de IA para vender, de la primera conversación al cierre.
-- **Precios:** [COMPLETAR: ¿cobras por charla? ¿mentorías o consultoría pagadas?]
+- **Precios (USD):**
+  - Charla: $250
+  - Mentoría o consultoría: $500 a $1,000
 - **Resultado que promete:** ayudar a emprendedores a pasar de las primeras ventas a un motor de crecimiento, con método y con IA.
 
 ## A quién le vendo (cliente ideal)
@@ -28,7 +30,7 @@
 
 ## Canales
 - Web y charlas: https://Diariodeuncomercial-stack.github.io
-- LinkedIn: [COMPLETAR: URL directa de tu perfil]
+- LinkedIn: aparece como "Pablo Mateo Ballarín Trizano". [COMPLETAR: URL directa del perfil]
 - Instagram: https://www.instagram.com/diariodeuncomercial_/
 
 ## Charlas
@@ -42,7 +44,13 @@
 - Español de Latinoamérica, directo y cercano, sin humo corporativo.
 - Frases cortas y contundentes. Ejemplos reales de ventas antes que teoría ("todo sale de esas reuniones, no de un libro").
 - Interactivo: preguntas al público, honestidad sobre los errores ("con lo que salió mal").
-- [COMPLETAR: palabras que usas y palabras que evitas. La skill `brand-voice` puede sacar tu estilo de tus posts]
+- Frases propias (úsalas con moderación, en cierres o momentos personales, nunca forzadas):
+  - "El caminante hace su camino al andar."
+  - "El tiempo de Dios es perfecto."
+  - "No se muere quien se va, solo se muere quien se olvida."
+- Palabras a evitar: [COMPLETAR si hay alguna. La skill `brand-voice` puede sacar más del estilo de tus posts]
 
-## Competidores y alternativas
-- [COMPLETAR]
+## Competidores y posicionamiento
+- No hay un competidor o referente directo: casi no hay comerciales metidos tan a fondo en IA.
+- **Posicionamiento:** el comercial que vende con IA. Combina ventas reales en la calle (2,000+ reuniones) con un stack de IA propio para vender. No es un gurú de ventas tradicional ni un técnico de IA que nunca vendió.
+- Alternativas que considera el cliente: speakers de ventas tradicionales sin IA, cursos genéricos de IA sin foco comercial, o no hacer nada.

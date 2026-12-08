@@ -10,19 +10,25 @@
 - **Qué hago:** ventas, IA y crecimiento para emprendedores. Doy charlas y clases en universidades e incubadoras (Universidad del Pacífico, La Nave, UPC, Makers).
 - **Idea central:** "Construir ya no es la ventaja. Gana el que sabe vender."
 - **Cómo trabajo:** armo todo con IA: decks en HTML, automatizaciones de ventas y tableros.
+- **Rol actual:** Partner Manager en yavendió!, una startup de IA que atiende y vende por WhatsApp e Instagram para pymes y ecommerce de LatAm. Armo el canal de partners. Antes fui Sales Lead: demos, llamadas y seguimientos todos los días.
+- **Credibilidad (números):** 2,000+ reuniones de venta · 380+ cuentas cerradas · 3M+ visualizaciones de contenido.
+- **Historia personal (para charlas):** disciplina (surf, fitness), retos (paracaídas, Choquequirao), de vendedor B2B a Partner Manager.
 
 ## Qué vendo
-- **Oferta principal:** [COMPLETAR: charlas, mentorías, consultoría, cursos… y precios aproximados]
-- **Resultado que promete:** [COMPLETAR]
+- **Oferta principal (marca personal):** charlas, clases invitadas, webinars y conversatorios para universidades, incubadoras y comunidades de emprendedores ("¿Una charla para tu comunidad?"). Contacto por LinkedIn o Instagram.
+- **Charla a pedido:** "Cómo vender con IA": el stack de IA para vender, de la primera conversación al cierre.
+- **Precios:** [COMPLETAR: ¿cobras por charla? ¿mentorías o consultoría pagadas?]
+- **Resultado que promete:** ayudar a emprendedores a pasar de las primeras ventas a un motor de crecimiento, con método y con IA.
 
 ## A quién le vendo (cliente ideal)
-- **Perfil:** emprendedores y startups en etapa temprana que saben construir pero no vender. [COMPLETAR: sector, tamaño, país]
-- **Quién compra:** [COMPLETAR: fundador, universidad, incubadora, empresa…]
-- **Dolor principal:** [COMPLETAR]
+- **Audiencia:** emprendedores y fundadores en etapa temprana de LatAm (sobre todo Perú) y estudiantes de negocios, que saben construir (y con IA, rápido) pero no saben vender.
+- **Quién contrata las charlas:** universidades (Universidad del Pacífico, UPC), incubadoras y comunidades (La Nave, Makers, Makers Fellowship), eventos (DIGIFEST).
+- **Dolor principal:** tienen una idea o un producto, pero no clientes que paguen. Venden "a pulso" sin proceso: dependen del fundador, sin seguimiento ni métricas.
+- **Mensajes clave:** construir ya no es ventaja, el producto se volvió abundante y lo escaso es la confianza del cliente · nadie compra tecnología, compran un problema resuelto · crecer no es suerte, es hipótesis y experimentos · de "vendo yo" a un sistema que vende (Encontrar → Llegar → Ordenar → Escalar).
 
 ## Canales
 - Web y charlas: https://Diariodeuncomercial-stack.github.io
-- LinkedIn: [COMPLETAR: URL]
+- LinkedIn: [COMPLETAR: URL directa de tu perfil]
 - Instagram: https://www.instagram.com/diariodeuncomercial_/
 
 ## Charlas
@@ -30,10 +36,12 @@
 - De 0 a un motor de ventas (Makers)
 - Crecer no es suerte (UPC, Growth Hacking)
 - De closer a escalador (UPC, DIGIFEST 2026)
+- Cómo vender con IA (webinar, Makers Fellowship)
 
 ## Tono de voz
 - Español de Latinoamérica, directo y cercano, sin humo corporativo.
-- Frases cortas y contundentes. Ejemplos reales de ventas antes que teoría.
+- Frases cortas y contundentes. Ejemplos reales de ventas antes que teoría ("todo sale de esas reuniones, no de un libro").
+- Interactivo: preguntas al público, honestidad sobre los errores ("con lo que salió mal").
 - [COMPLETAR: palabras que usas y palabras que evitas. La skill `brand-voice` puede sacar tu estilo de tus posts]
 
 ## Competidores y alternativas

@@ -30,7 +30,7 @@
 
 ## Canales
 - Web y charlas: https://Diariodeuncomercial-stack.github.io
-- LinkedIn: aparece como "Pablo Mateo Ballarín Trizano". [COMPLETAR: URL directa del perfil]
+- LinkedIn: https://www.linkedin.com/in/pablo-mateo-balarin-trisano-640639211
 - Instagram: https://www.instagram.com/diariodeuncomercial_/
 
 ## Charlas
